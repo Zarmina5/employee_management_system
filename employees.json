@@ -16,5 +16,11 @@
           "name": "Eman Rehman",
           "department": "Clerk ",
           "salary": 20000
+     },
+     {
+          "employee_id": 90,
+          "name": "abcd",
+          "department": "hr",
+          "salary": 89000
      }
 ]

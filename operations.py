@@ -149,6 +149,8 @@ def update_employee():
                  break
              else:
                  print("invalid choise enter")
+    else:
+          print("ID doesn't exist.")
 
 def delete_employee():
     data=file_handler.load_employees()
